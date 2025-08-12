@@ -1,0 +1,15 @@
+{
+  "theme": "light",
+  "auto_start_tracking": true,
+  "minimize_to_tray": true,
+  "show_notifications": true,
+  "work_hours": {
+    "start": "09:00",
+    "end": "17:00"
+  },
+  "focus_duration": 25,
+  "break_duration": 5,
+  "long_break_duration": 15,
+  "data_sync_enabled": false,
+  "api_endpoint": "http://localhost:3001/api"
+}
